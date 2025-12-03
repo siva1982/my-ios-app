@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="1.0">
+    <object id="PBXProject">
+        <object id="main">
+            <name>my-ios-app</name>
+            <compatibilityVersion>Xcode 14.0</compatibilityVersion>
+            <minimumBaseSDK>iphoneos14.0</minimumBaseSDK>
+            <target>
+                <id>my-ios-app</id>
+                <name>my-ios-app</name>
+                <type>application</type>
+                <platform>ios</platform>
+                <deploymentTarget>
+                    <iOS>14.0</iOS>
+                </deploymentTarget>
+            </target>
+        </object>
+    </object>
+    <object id="PBXFileReference">
+        <object id="mainFile">
+            <path>my-ios-app</path>
+            <sourceTree>source.root</sourceTree>
+        </object>
+    </object>
+    <object id="PBXGroup">
+        <object id="mainGroup">
+            <name>my-ios-app</name>
+            <children>
+                <object id="my-ios-app.xcworkspace"/>
+                <object id="my-ios-appTests"/>
+                <object id="my-ios-appUITests"/>
+            </children>
+        </object>
+    </object>
+</project>
